@@ -32,10 +32,10 @@
 |2|BATTERY USED|
 |3|APPORIATE AGE LIMIT|
 |4|TOY SHOULD BE PORTABLE|
-|5|ABLE TO CONTROLL THROUGH RC OR CELL PHONE|
+|5|ABLE TO CONTROL THROUGH RC OR CELL PHONE|
 
-##PROBLEM DEFININATION VERSION 1.1:-
-Design a TOY LAUNCHER which should be portable user-friendly and should use eco-friendly battery and be abble to controll by rc or cell phone
+##PROBLEM DEFINITION VERSION 1.1:-
+Design a TOY LAUNCHER which should be portable user-friendly and should use an eco-friendly battery and be able to control by RC or cell phone
 
 #IDENTIFYLING CLIENT CONSTRAINTS
 ### TABLE 4:Constraints Identifliyed
@@ -46,7 +46,8 @@ Design a TOY LAUNCHER which should be portable user-friendly and should use eco-
 |3|DURATION FOR COMPLETION OF TOY|
 |4|
 
-##PROBLEM DEFININATION VERSION 1.2:-
+##PROBLEM DEFINITION VERSION 1.2:-
+
 
 
 
